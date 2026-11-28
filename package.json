@@ -51,7 +51,7 @@
   },
   "files": ["dist", "README.md", "LICENSE"],
   "scripts": {
-    "build": "bun build ./src/index.ts --outdir ./dist --target node && bun build ./src/bin/cli.ts --outdir ./dist/bin --target node && tsc --emitDeclarationOnly",
+    "build": "bun build ./src/index.ts --outdir ./dist --target node && bun build ./src/bin/cli.ts --outdir ./dist/bin --target node && bun build ./src/agents/index.ts --outdir ./dist/agents --target node && bun build ./src/probes/index.ts --outdir ./dist/probes --target node && tsc --emitDeclarationOnly",
     "dev": "bun run --watch src/bin/cli.ts",
     "test": "bun test",
     "lint": "biome check .",
